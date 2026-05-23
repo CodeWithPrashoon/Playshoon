@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    to bottom,
+    #9333ea,
+    #3b82f6
+  );
+  border-radius: 20px;
+}
+
+/* GLOW EFFECT */
+
+.glow {
+  box-shadow:
+    0 0 10px rgba(168,85,247,0.6),
+    0 0 20px rgba(168,85,247,0.4),
+    0 0 40px rgba(168,85,247,0.3);
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.floating {
+  animation: floating 3s ease-in-out infinite;
+}
+
+/* BACKGROUND GLOW */
+
+.bg-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: rgba(168,85,247,0.15);
+  filter: blur(120px);
+  border-radius: 50%;
+  z-index: 0;
+}
